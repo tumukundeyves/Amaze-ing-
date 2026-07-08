@@ -1,0 +1,9 @@
+[project]
+name = "mazegen"
+version = "1.0.0"
+authors = [
+  { name = "mapszczo" }, {name = "ytumukun"}
+]
+description = "Package for the A_maze_ing project. Includes MazeGenerator."
+readme = "README.md"
+requires-python = ">=3.10"

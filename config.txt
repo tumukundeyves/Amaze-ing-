@@ -1,0 +1,10 @@
+# A-Maze-ing configuration file
+# Lines starting with # are comments and are ignored
+
+WIDTH=20
+HEIGHT=10
+ENTRY=0,0
+EXIT=1,9
+OUTPUT_FILE=output
+PERFECT=True
+SEED = 42
